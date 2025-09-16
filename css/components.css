@@ -1,0 +1,32 @@
+.header {
+  display: grid;
+  align-content: center;
+  height: 7.812vh;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  margin-inline: 5.555vw;
+}
+
+.main-phrase {
+  font-weight: 800;
+  font-size: 24px;
+}
+
+.dark-mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dark-mode-text {
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.content-container {
+  background: black;
+}
